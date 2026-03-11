@@ -1,0 +1,8 @@
+{
+  "turboConsoleLog.addSemicolonInTheEnd": true,
+  "turboConsoleLog.insertEnclosingClass": true,
+  "turboConsoleLog.insertEnclosingFunction": true,
+  "turboConsoleLog.quote": "\"",
+  "turboConsoleLog.delimiterInsideMessage": "~",
+  "turboConsoleLog.includeFileNameAndLineNum": true
+}

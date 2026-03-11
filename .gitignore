@@ -145,5 +145,7 @@ examples/coding-agent-workspace
 .cursorignore
 
 # VS Code files
-.vscode/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
 .cursorignore

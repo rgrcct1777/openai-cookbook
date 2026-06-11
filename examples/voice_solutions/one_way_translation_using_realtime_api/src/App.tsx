@@ -3,6 +3,7 @@ import { Routes, Route, Link } from 'react-router-dom';
 import './App.scss';
 import { SpeakerPage } from './pages/SpeakerPage';
 import { ListenerPage } from './pages/ListenerPage';
+import { Analytics } from '@vercel/analytics/react';
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         {/* Optionally, a default route or home page */}
         <Route path="/" element={<h1>Open /Speaker and /Listener</h1>} />
       </Routes>
+      <Analytics />
     </div>
   );
 }
